@@ -1,4 +1,4 @@
-// src/context/CartContext.tsx
+
 import React, { createContext, useContext, useReducer, ReactNode } from 'react';
 import { Product, CartItem, CartState } from '../types';
 

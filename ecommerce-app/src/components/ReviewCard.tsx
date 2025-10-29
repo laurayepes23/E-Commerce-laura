@@ -1,4 +1,4 @@
-// src/components/ReviewCard.tsx
+
 import React from 'react';
 import { View, Text, Image, TouchableOpacity, StyleSheet } from 'react-native';
 import { Review } from '../types';

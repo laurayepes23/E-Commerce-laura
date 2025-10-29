@@ -1,4 +1,4 @@
-// src/data/userData.ts
+
 import { User, PaymentMethod } from '../types';
 
 export const CURRENT_USER: User = {

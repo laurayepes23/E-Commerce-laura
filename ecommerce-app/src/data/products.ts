@@ -1,7 +1,6 @@
-// src/data/products.ts
+
 import { Product } from '../types';
 
-// src/data/products.ts - CON IMÁGENES REALES
 export const PRODUCTS: Product[] = [
   {
     id: 1,

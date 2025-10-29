@@ -1,4 +1,4 @@
-// src/components/CustomDrawer.tsx - Versión simplificada
+
 import React from 'react';
 import {
   View,

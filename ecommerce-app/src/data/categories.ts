@@ -1,4 +1,4 @@
-// src/data/categories.ts
+
 import { Category } from '../types';
 
 export const CATEGORIES: Category[] = [
